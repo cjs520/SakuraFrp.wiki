@@ -1,5 +1,5 @@
 示例 Frps 配置文件，用于对接 Sakura Panel 面板。
-
+```
 [common]
 # Frp 绑定地址，默认 0.0.0.0 无需修改
 bind_addr = 0.0.0.0
@@ -49,3 +49,5 @@ api_baseurl = http://example.com.com/api/
 
 # Api 密码
 api_token = SakuraFrpToken
+
+```
